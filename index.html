@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171516">
+    <meta
+      name="description"
+      content="Formulario del test de dones de Iglesia Redención."
+    >
+    <title>Test de dones | Iglesia Redención</title>
+    <link rel="icon" type="image/png" href="src/img/app-icon-192.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="test-data.js" defer></script>
+    <script src="xlsx-io.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-backdrop" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="brand">
+        <img class="brand-logo" src="src/img/lg.png" alt="">
+        <span class="brand-copy">
+          <strong>Iglesia Redención</strong>
+          <span>Una iglesia que expresa a Cristo</span>
+        </span>
+      </div>
+      <button id="home-button" class="back-link" type="button" aria-label="Volver al inicio del test">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="m3 10 9-7 9 7"></path>
+          <path d="M5 9v12h14V9M9 21v-7h6v7"></path>
+        </svg>
+        <span>Inicio</span>
+      </button>
+    </header>
+
+    <main class="main-content">
+      <section id="intro-panel" class="panel intro-panel">
+        <p class="eyebrow">Ministerio · Conócete para servir</p>
+        <h1>Test de dones</h1>
+        <p class="intro-copy">
+          Responde con sinceridad para reconocer tus dones manifiestos y latentes.
+          No hay respuestas correctas o incorrectas.
+        </p>
+
+        <div class="notice">
+          <span class="notice-icon" aria-hidden="true">i</span>
+          <p>
+            El test tiene seis secciones personales y dos evaluaciones para
+            personas cercanas. Si solo consigues una, sus respuestas se usarán
+            también en la segunda evaluación.
+          </p>
+        </div>
+
+        <form id="identity-form" class="identity-form">
+          <div class="name-fields">
+            <label>
+              Nombre(s)
+              <input name="firstName" type="text" autocomplete="given-name" required>
+            </label>
+            <label>
+              Apellidos
+              <input name="lastName" type="text" autocomplete="family-name" required>
+            </label>
+          </div>
+          <button class="button button-primary" type="submit">Comenzar el test</button>
+          <button id="resume-button" class="button button-secondary" type="button" hidden>Continuar test guardado</button>
+          <button id="view-results-button" class="button button-secondary" type="button" hidden>Ver resultados del test de dones</button>
+        </form>
+
+        <p id="storage-status" class="storage-status" role="status" hidden></p>
+        <p class="scale-note">
+          En las secciones personales: 4 Muchísimo · 3 Mucho · 2 Hasta cierto
+          punto · 1 Muy poco · 0 Nada.
+        </p>
+      </section>
+
+      <section id="survey-panel" class="panel survey-panel" hidden>
+        <div class="survey-topline">
+          <p class="eyebrow">Test de dones</p>
+          <p id="identity-summary" class="identity-summary"></p>
+        </div>
+        <div class="overall-progress" aria-live="polite">
+          <div class="progress-label">
+            <span>Progreso total</span>
+            <span id="overall-count">0 de 240 respuestas</span>
+          </div>
+          <p id="survey-storage-status" class="storage-status" role="status" hidden></p>
+          <div class="progress-track">
+            <div id="overall-progress-bar" class="progress-bar"></div>
+          </div>
+        </div>
+        <div class="observer-tools">
+          <div class="observer-tool-heading">
+            <strong>Comparte esta evaluación en Excel</strong>
+            <span>Exporta este archivo y compártelo con la persona cercana para que lo complete. Cuando te lo devuelva, impórtalo aquí: sus respuestas se cargarán automáticamente. Conserva el nombre del archivo.</span>
+          </div>
+          <div class="observer-tool-groups">
+            <div id="observer-tool-group-7" class="observer-tool-group">
+              <div class="observer-tool-group-heading">
+                <strong>Sección 7 · Primera persona cercana</strong>
+                <span>evaluacion-seccion-7.xlsx</span>
+              </div>
+              <div class="observer-tool-buttons">
+                <button id="export-observer-7-button" class="button button-secondary icon-button" type="button" aria-label="Exportar sección 7 a Excel" title="Exportar sección 7 a Excel">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 16v4h14v-4"/></svg>
+                  <span class="screen-reader-only">Exportar sección 7 a Excel</span>
+                </button>
+                <button id="import-observer-7-button" class="button button-secondary icon-button" type="button" aria-label="Importar respuestas de la sección 7" title="Importar respuestas de la sección 7">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V10m0 0-4 4m4-4 4 4M5 7V3h14v4"/></svg>
+                  <span class="screen-reader-only">Importar respuestas de la sección 7</span>
+                </button>
+                <input id="observer-7-file-input" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
+              </div>
+            </div>
+            <div id="observer-tool-group-8" class="observer-tool-group">
+              <div class="observer-tool-group-heading">
+                <strong>Sección 8 · Segunda persona cercana</strong>
+                <span>evaluacion-seccion-8.xlsx</span>
+              </div>
+              <div class="observer-tool-buttons">
+                <button id="export-observer-8-button" class="button button-secondary icon-button" type="button" aria-label="Exportar sección 8 a Excel" title="Exportar sección 8 a Excel">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 16v4h14v-4"/></svg>
+                  <span class="screen-reader-only">Exportar sección 8 a Excel</span>
+                </button>
+                <button id="import-observer-8-button" class="button button-secondary icon-button" type="button" aria-label="Importar respuestas de la sección 8" title="Importar respuestas de la sección 8">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V10m0 0-4 4m4-4 4 4M5 7V3h14v4"/></svg>
+                  <span class="screen-reader-only">Importar respuestas de la sección 8</span>
+                </button>
+                <input id="observer-8-file-input" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
+              </div>
+            </div>
+          </div>
+          <p id="observer-file-status" class="observer-file-status" role="status" aria-live="polite" hidden></p>
+        </div>
+        <nav id="section-navigation" class="section-navigation" aria-label="Secciones del test"></nav>
+        <div id="section-content"></div>
+        <div class="section-controls">
+          <button id="back-button" class="button button-secondary" type="button" aria-label="Anterior">
+            <svg class="mobile-action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5m7 7-7-7 7-7"/></svg>
+            <span class="action-button-label">Anterior</span>
+          </button>
+          <span id="section-count" class="section-count"></span>
+          <button id="next-button" class="button button-primary" type="button" aria-label="Siguiente">
+            <svg class="mobile-action-icon next-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+            <svg class="mobile-action-icon results-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19V5m0 14h16M8 16v-4m4 4V7m4 9v-6"/></svg>
+            <span class="action-button-label">Siguiente</span>
+          </button>
+        </div>
+        <p id="section-error" class="form-error" role="alert" hidden></p>
+      </section>
+
+      <section id="results-panel" class="panel results-panel" hidden>
+        <div class="print-page-heading">
+          <img src="src/img/lg1.png" alt="Logo de Iglesia Redención">
+        </div>
+        <p class="eyebrow">Tu perfil de servicio</p>
+        <h1>Resultados del test</h1>
+        <p id="results-greeting" class="intro-copy"></p>
+        <div class="notice result-notice">
+          <span class="notice-icon" aria-hidden="true">i</span>
+          <p>
+            Estos resultados son una guía para la reflexión y el servicio. Conversa
+            sobre ellos con tus líderes y comunidad; no son una etiqueta ni
+            sustituyen el acompañamiento pastoral.
+          </p>
+        </div>
+        <label class="result-count-control">
+          Dones destacados
+          <select id="result-count">
+            <option value="3">Mostrar los primeros 3</option>
+            <option value="4">Mostrar los primeros 4</option>
+            <option value="5" selected>Mostrar los primeros 5</option>
+          </select>
+        </label>
+        <div class="results-columns">
+          <section aria-labelledby="manifest-title">
+            <h2 id="manifest-title">Dones manifiestos</h2>
+            <p class="result-explainer">Puntuación basada en tus respuestas y las dos evaluaciones.</p>
+            <ol id="manifest-results" class="result-list"></ol>
+          </section>
+          <section aria-labelledby="latent-title">
+            <h2 id="latent-title">Dones latentes</h2>
+            <p class="result-explainer">Puntuación basada en las secciones personales 2, 4 y 6, excluyendo los dones manifiestos seleccionados.</p>
+            <ol id="latent-results" class="result-list"></ol>
+          </section>
+        </div>
+        <details class="score-details">
+          <summary>Ver puntuaciones de los 30 dones</summary>
+          <div class="print-page-heading score-print-heading">
+            <div>
+              <h2>Resultados totales</h2>
+              <p id="print-results-name"></p>
+            </div>
+            <img src="src/img/lg1.png" alt="Logo de Iglesia Redención">
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Don</th>
+                  <th scope="col">Suma A</th>
+                  <th scope="col">Manifiesto</th>
+                  <th scope="col">Suma B</th>
+                  <th scope="col">Latente</th>
+                </tr>
+              </thead>
+              <tbody id="score-table-body"></tbody>
+            </table>
+          </div>
+        </details>
+        <div class="result-actions">
+          <button id="download-image-button" class="button button-secondary icon-button" type="button" aria-label="Descargar resultados como imagen" title="Descargar resultados como imagen">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 16v4h14v-4"/></svg>
+            <span class="screen-reader-only">Descargar resultados como imagen</span>
+          </button>
+          <button id="share-image-button" class="button button-secondary icon-button" type="button" aria-label="Compartir resultados" title="Compartir resultados">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2m-6.6 7 6.6 4.2"/></svg>
+            <span class="screen-reader-only">Compartir resultados</span>
+          </button>
+          <button id="print-button" class="button button-secondary icon-button" type="button" aria-label="Imprimir resultados" title="Imprimir resultados">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6zM18 12h.01"/></svg>
+            <span class="screen-reader-only">Imprimir resultados</span>
+          </button>
+          <button id="restart-button" class="button button-primary result-restart-button" type="button" aria-label="Comenzar un test nuevo" title="Comenzar un test nuevo">
+            <svg class="mobile-action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 7v5h-5"/><path d="M20 12a8 8 0 1 1-2.34-5.66L20 9"/></svg>
+            <span class="action-button-label">Comenzar un test nuevo</span>
+          </button>
+        </div>
+        <p id="export-status" class="storage-status" role="status" hidden></p>
+      </section>
+      <footer class="site-footer">Iglesia Redención · Una iglesia que expresa a Cristo</footer>
+    </main>
+    <dialog id="observer-empty-dialog" class="confirmation-dialog" aria-labelledby="observer-empty-title" aria-describedby="observer-empty-description">
+      <h2 id="observer-empty-title">¿Continuar con la sección 8 vacía?</h2>
+      <div class="notice confirmation-notice">
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p id="observer-empty-description">Si continúas, las respuestas de la sección 7 se repetirán para completar esta sección y calcular los resultados.</p>
+      </div>
+      <form method="dialog" class="confirmation-dialog-actions">
+        <button class="button button-secondary" type="submit" value="cancel">Volver a responder</button>
+        <button class="button button-primary" type="submit" value="continue">Continuar</button>
+      </form>
+    </dialog>
+    <dialog id="restart-confirmation-dialog" class="confirmation-dialog" aria-labelledby="restart-confirmation-title" aria-describedby="restart-confirmation-description">
+      <h2 id="restart-confirmation-title">¿Comenzar un test nuevo?</h2>
+      <div class="notice confirmation-notice">
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p id="restart-confirmation-description">Si aún no descargaste tu resultado, puedes hacerlo antes de comenzar. No es obligatorio: podrás volver a verlo escribiendo tu nombre en la pantalla de inicio.</p>
+      </div>
+      <form method="dialog" class="confirmation-dialog-actions">
+        <button class="button button-secondary" type="submit" value="cancel">Seguir viendo resultados</button>
+        <button class="button button-primary" type="submit" value="continue">Comenzar un test nuevo</button>
+      </form>
+    </dialog>
+  </body>
+</html>
