@@ -55,11 +55,11 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "2",
-          "text": "… integrandome a otras culturas y adaptandome a su forma de vida"
+          "text": "… integrándome a otras culturas y adaptándome a su forma de vida"
         },
         {
           "id": "3",
-          "text": "… viviendo sin casarme o sin hijos (si está casado marque la columna de la derecha)"
+          "text": "… viviendo sin casarme o sin hijos (si está casado seleccione la opción \"Nada\")"
         },
         {
           "id": "4",
@@ -75,7 +75,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "7",
-          "text": "… formulando metas que les pueden parecer irreales a los demás y tratando de alcanzarla de manera sistemática"
+          "text": "… formulando metas que les pueden parecer irreales a los demás y tratando de alcanzarlas de manera sistemática"
         },
         {
           "id": "8",
@@ -83,7 +83,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "9",
-          "text": "…interviniendo para liberar a otros de influencias demoníacas"
+          "text": "… interviniendo para liberar a otros de influencias demoníacas"
         },
         {
           "id": "10",
@@ -91,7 +91,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "11",
-          "text": "…elaborando y utilizando materiales que ayuden a los demás a aprender de manera sencilla e interesante"
+          "text": "… elaborando y utilizando materiales que ayuden a los demás a aprender de manera sencilla e interesante"
         },
         {
           "id": "12",
@@ -107,15 +107,15 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "15",
-          "text": "… reparando cosas y manteniendolas en buen estado"
+          "text": "… reparando cosas y manteniéndolas en buen estado"
         },
         {
           "id": "16",
-          "text": "…trabajando en la retaguardia para ayudar a otros que están desempeñando un ministerio más visible"
+          "text": "… trabajando en la retaguardia para ayudar a otros que están desempeñando un ministerio más visible"
         },
         {
           "id": "17",
-          "text": "… dando la bienvenida incluso a los invitados inesperados y ofreciendoles comida y alojamiento"
+          "text": "… dando la bienvenida incluso a los invitados inesperados y ofreciéndoles comida y alojamiento"
         },
         {
           "id": "18",
@@ -139,7 +139,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "23",
-          "text": "… ocupandome de los que están al margen de la sociedad"
+          "text": "… ocupándome de los que están al margen de la sociedad"
         },
         {
           "id": "24",
@@ -151,7 +151,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "26",
-          "text": "… preocupandome por el bienestar espiritual de otros cristianos y apóyandole en su desarrollo espiritual"
+          "text": "… preocupándome por el bienestar espiritual de otros cristianos y apoyándolos en su desarrollo espiritual"
         },
         {
           "id": "27",
@@ -182,19 +182,19 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "32",
-          "text": "… mantener contacto con gente de otras culturas,"
+          "text": "… mantener contacto con gente de otras culturas"
         },
         {
           "id": "33",
-          "text": "… descubrir si es voluntad de Dios que yo me mantenga soltero. (Si esta casado marque la columna de la derecha)"
+          "text": "… descubrir si es voluntad de Dios que yo me mantenga soltero. (si está casado seleccione la opción \"Nada\")"
         },
         {
           "id": "34",
-          "text": "… evaluar lo que dicen otros cristianos para estar seguro de que se ajusta a las escrituras."
+          "text": "… evaluar lo que dicen otros cristianos para estar seguro de que se ajusta a las Escrituras."
         },
         {
           "id": "35",
-          "text": "... hablar con no creyentes sobre la fe en Cristo."
+          "text": "… hablar con no creyentes sobre la fe en Cristo."
         },
         {
           "id": "36",
@@ -206,11 +206,11 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "38",
-          "text": "… estar en contacto con personas y proyectos que necesitan asistencia financiera,"
+          "text": "… estar en contacto con personas y proyectos que necesitan asistencia financiera"
         },
         {
           "id": "39",
-          "text": "… permitir que Dios me utilice en su batalla contra los poderes demoníacos,"
+          "text": "… permitir que Dios me utilice en su batalla contra los poderes demoníacos"
         },
         {
           "id": "40",
@@ -222,7 +222,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "42",
-          "text": "… ir más allá del nivel racional y hablar con Dios y adorarlo en lenguas diferentes,"
+          "text": "… ir más allá del nivel racional y hablar con Dios y adorarlo en lenguas diferentes"
         },
         {
           "id": "43",
@@ -234,7 +234,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "45",
-          "text": "… hacer algo práctico para Dios con mis manos,"
+          "text": "… hacer algo práctico para Dios con mis manos"
         },
         {
           "id": "46",
@@ -242,7 +242,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "47",
-          "text": "… proporcionar una atmosfera acogedora con mi casa para los desconocidos."
+          "text": "… proporcionar una atmósfera acogedora en mi casa para los desconocidos."
         },
         {
           "id": "48",
@@ -266,15 +266,15 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "53",
-          "text": "… implicarme más con personas que normalmente están siendo descuidados o son rechazados por la sociedad,"
+          "text": "… implicarme más con las personas que suelen ser descuidadas o rechazadas por la sociedad"
         },
         {
           "id": "54",
-          "text": "… experimentar que Dios trabaja en mi por obras señales y milagros."
+          "text": "… experimentar que Dios trabaja en mí para obrar en señales y milagros."
         },
         {
           "id": "55",
-          "text": "… participar en la creación de nuevas iglesias para alanzar así a personas que de otro modo nunca serían alcanzadas,"
+          "text": "… participar en la creación de nuevas iglesias para alcanzar así a personas que de otro modo nunca serían alcanzadas"
         },
         {
           "id": "56",
@@ -305,7 +305,7 @@ window.DONES_TEST_DATA = {
       "questions": [
         {
           "id": "61",
-          "text": "… de ser capaz de desarrollar planes que ha hecho posible la realización de una tarea en la iglesia de forma más eficiente"
+          "text": "… de ser capaz de desarrollar planes que han hecho posible la realización de una tarea en la iglesia de forma más eficiente"
         },
         {
           "id": "62",
@@ -313,7 +313,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "63",
-          "text": "… de tener más enegería para dedicarme a Dios por ser soltero. (Si está casado marque la columna derecha)"
+          "text": "… de tener más energía para dedicarme a Dios por ser soltero. (si está casado seleccione la opción \"Nada\")"
         },
         {
           "id": "64",
@@ -321,7 +321,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "65",
-          "text": "… de haber sido utilizado por Dios para conducir a otros hacia jesuCristo"
+          "text": "… de haber sido utilizado por Dios para conducir a otros hacia Jesucristo"
         },
         {
           "id": "66",
@@ -329,7 +329,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "67",
-          "text": "… que otros me hayan tomado por \"loco\" por ponerme metas utópicas,"
+          "text": "… que otros me hayan tomado por \"loco\" por ponerme metas utópicas"
         },
         {
           "id": "68",
@@ -365,11 +365,11 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "76",
-          "text": "… de que lo líderes cristianos han sido más eficientes en sus ministerios cuando yo les he ayudado a realizar alguna de sus tareas,"
+          "text": "… de que los líderes cristianos han sido más eficientes en sus ministerios cuando yo les he ayudado a realizar alguna de sus tareas"
         },
         {
           "id": "77",
-          "text": "… de que la gente disfruta reuniendose en mi casa mas que haciéndolo en otros lugares,"
+          "text": "… de que la gente disfruta reuniéndose en mi casa más que haciéndolo en otros lugares"
         },
         {
           "id": "78",
@@ -377,7 +377,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "79",
-          "text": "… de que mi interpretación de lenguas ha sido particularmente  relevante en algunas situaciones."
+          "text": "… de que mi interpretación de lenguas ha sido particularmente relevante en algunas situaciones."
         },
         {
           "id": "80",
@@ -440,7 +440,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "93",
-          "text": "Puedo indetificarme con las palabras de Pablo cuando dice que otros deberían permanecer solteros."
+          "text": "Puedo identificarme con las palabras de Pablo cuando dice que otros deberían permanecer solteros."
         },
         {
           "id": "94",
@@ -468,7 +468,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "100",
-          "text": "Me molesta mucho que a otros cristianos que en la mayoría de las iglesias se ore poco por los enfermos."
+          "text": "Me molesta mucho más que a otros cristianos que en la mayoría de las iglesias se ore poco por los enfermos."
         },
         {
           "id": "101",
@@ -480,7 +480,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "103",
-          "text": "Disfruto ayudando a los demás a buscar respuesta a sus problemas"
+          "text": "Disfruto ayudando a los demás a buscar respuestas a sus problemas"
         },
         {
           "id": "104",
@@ -492,7 +492,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "106",
-          "text": "Me satisface realizar tareas que a los demás no les guste."
+          "text": "Me satisface realizar tareas que a los demás no les gusten."
         },
         {
           "id": "107",
@@ -500,7 +500,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "108",
-          "text": "Me tomo enserio las peticiones de los demás, y oro por ellas de forma regular."
+          "text": "Me tomo en serio las peticiones de los demás, y oro por ellas de forma regular."
         },
         {
           "id": "109",
@@ -508,7 +508,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "110",
-          "text": "Me gusta estudiar la bíblia y pensar en cómo aplicarla a situaciones actuales."
+          "text": "Me gusta estudiar la Biblia y pensar en cómo aplicarla a situaciones actuales."
         },
         {
           "id": "111",
@@ -536,11 +536,11 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "117",
-          "text": "Oro para que Dios me proporcione un mensaje por los demás con más frecuencia de lo que lo ha hecho hasta ahora."
+          "text": "Oro para que Dios me proporcione un mensaje para los demás con más frecuencia de lo que lo ha hecho hasta ahora."
         },
         {
           "id": "118",
-          "text": "Noto cuando los demás necesitan algo, y siempre estoy deseoso de proporcionarselo."
+          "text": "Noto cuando los demás necesitan algo, y siempre estoy deseoso de proporcionárselo."
         },
         {
           "id": "119",
@@ -567,11 +567,11 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "123",
-          "text": "… negarme la posibilidad de formar una familia. (Si está casado marque la columna derecha)"
+          "text": "… negarme la posibilidad de formar una familia. (si está casado seleccione la opción \"Nada\")"
         },
         {
           "id": "124",
-          "text": "… determinar si las palabras de una persona tienen un divino, humano o sabático."
+          "text": "… determinar si las palabras de una persona tienen origen divino, humano o satánico."
         },
         {
           "id": "125",
@@ -583,7 +583,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "127",
-          "text": "… orar y trabajar por cosas que otros cristianos consideran imposible."
+          "text": "… orar y trabajar por cosas que otros cristianos consideran imposibles."
         },
         {
           "id": "128",
@@ -591,7 +591,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "129",
-          "text": "… Reconocer si hay tareas de la vida de una persona influidas por el demonio."
+          "text": "… Reconocer si hay áreas de la vida de una persona influidas por el demonio."
         },
         {
           "id": "130",
@@ -599,15 +599,15 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "131",
-          "text": "… compartir información y conocimiento de manera lógica, interesante, y fácil de comprender."
+          "text": "… compartir información y conocimiento de manera lógica, interesante y fácil de comprender."
         },
         {
           "id": "132",
-          "text": "… orar públciamente o hablar palabras inspiradas por Dios por medio de lenguas."
+          "text": "… orar públicamente o hablar palabras inspiradas por Dios por medio de lenguas."
         },
         {
           "id": "133",
-          "text": "… aplicar el conocimiento teórico  a una situación concreta,"
+          "text": "… aplicar el conocimiento teórico a una situación concreta"
         },
         {
           "id": "134",
@@ -615,7 +615,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "135",
-          "text": "… resolver problemas técnicos que normalmente necesitan un oeprador especializado."
+          "text": "… resolver problemas técnicos que normalmente necesitan un operario especializado."
         },
         {
           "id": "136",
@@ -635,7 +635,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "140",
-          "text": "… descubrir, formular, y sistematizar hechos e ideas que puedes ser importantes para la vida de la iglesia."
+          "text": "… descubrir, formular, y sistematizar hechos e ideas que pueden ser importantes para la vida de la iglesia."
         },
         {
           "id": "141",
@@ -655,7 +655,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "145",
-          "text": "… aconsejar a grupos o a la iglesia sobre su situación espíritual."
+          "text": "… aconsejar a grupos o a la iglesia sobre su situación espiritual."
         },
         {
           "id": "146",
@@ -675,7 +675,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "150",
-          "text": "… ejercitar una forma creativa de comunicaicón como la pintura, el teatro, la pantomima, etc"
+          "text": "… ejercitar una forma creativa de comunicación como la pintura, el teatro, la pantomima, etc."
         }
       ]
     },
@@ -694,7 +694,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "153",
-          "text": "… permanecer soltero para servir mejor al reino de Dios (si está casado marque la columna derecha)"
+          "text": "… permanecer soltero para servir mejor al reino de Dios (si está casado seleccione la opción \"Nada\")"
         },
         {
           "id": "154",
@@ -738,7 +738,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "164",
-          "text": "… negarme a mi mismo la ropa cara, una casa cómoda, y la buena comida si es necesario."
+          "text": "… negarme a mí mismo la ropa cara, una casa cómoda y la buena comida si es necesario."
         },
         {
           "id": "165",
@@ -746,7 +746,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "166",
-          "text": "… aliviar de tareas a los cristianos que están sobrecargados de trabajo ofreciendoles mi propio tiempo y energía para ayudarles."
+          "text": "… aliviar de tareas a los cristianos que están sobrecargados de trabajo ofreciéndoles mi propio tiempo y energía para ayudarles."
         },
         {
           "id": "167",
@@ -758,15 +758,15 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "169",
-          "text": "… explicar en público el significado de lo que dicen los que hablan en lenguas si Dios me revela su significado3"
+          "text": "… explicar en público el significado de lo que dicen los que hablan en lenguas si Dios me revela su significado."
         },
         {
           "id": "170",
-          "text": "… invertir más tiempo en el desarrollo de nuevas ideas que ayuden a la causa de Cristo"
+          "text": "… invertir más tiempo en el desarrollo de nuevas ideas que ayuden a la causa de Cristo."
         },
         {
           "id": "171",
-          "text": "… asumir el liderazgo de un grupo grande de cristianos"
+          "text": "… asumir el liderazgo de un grupo grande de cristianos."
         },
         {
           "id": "172",
@@ -774,15 +774,15 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "173",
-          "text": "… trabajar en un ministerio de la iglesia que se dedique especialmente a los menos privilegiados de la sociedad"
+          "text": "… trabajar en un ministerio de la iglesia que se dedique especialmente a los menos privilegiados de la sociedad."
         },
         {
           "id": "174",
-          "text": "… orar concetrandome en asuntos que desde una perspectiva humana no tienen ninguna esperanza de solucionarse,"
+          "text": "… orar concentrándome en asuntos que desde una perspectiva humana no tienen ninguna esperanza de solucionarse"
         },
         {
           "id": "175",
-          "text": "… mediar en los conflictos entre diferentes iglesias,"
+          "text": "… mediar en los conflictos entre diferentes iglesias"
         },
         {
           "id": "176",
@@ -790,7 +790,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "177",
-          "text": "… comunicar los mensajes del Señor a los miembros de la iglesia aun cuando estos mensajes sea impopulares."
+          "text": "… comunicar los mensajes del Señor a los miembros de la iglesia aun cuando estos mensajes sean impopulares."
         },
         {
           "id": "178",
@@ -810,15 +810,15 @@ window.DONES_TEST_DATA = {
   "observers": [
     {
       "id": "reviewer-1",
-      "title": "Persona cercana 1",
+      "title": "Me puedo imaginar que…",
       "questions": [
         {
           "id": "A",
-          "text": "… disfrutaría ocupandose de los detalles organizativos de ciertas tareas"
+          "text": "… disfrutaría ocupándose de los detalles organizativos de ciertas tareas"
         },
         {
           "id": "B",
-          "text": "… le haría muy nfeliz pasar la mayor parte de su vida en otra cultura."
+          "text": "… le haría muy feliz pasar la mayor parte de su vida en otra cultura."
         },
         {
           "id": "C",
@@ -838,7 +838,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "G",
-          "text": "… estaría dispuesto a correr riesgos personales para alcanzar su objetivos."
+          "text": "… estaría dispuesto a correr riesgos personales para alcanzar sus objetivos."
         },
         {
           "id": "H",
@@ -866,7 +866,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "N",
-          "text": "… sería más feliz teniendo pocos bienes materiales que tiendo muchos."
+          "text": "… sería más feliz teniendo pocos bienes materiales que teniendo muchos."
         },
         {
           "id": "O",
@@ -878,7 +878,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "Q",
-          "text": "… sería más fácil teniendo invitados que no teniendolos."
+          "text": "… sería más feliz teniendo invitados que no teniéndolos."
         },
         {
           "id": "R",
@@ -886,11 +886,11 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "S",
-          "text": "… sería capaz de interpretar a lo que otros dicen cuando hablan lenguas"
+          "text": "… sería capaz de interpretar lo que otros dicen cuando hablan lenguas"
         },
         {
           "id": "T",
-          "text": "… disfrutaría especialmente retirandose de todas sus actividades normales para concentrarse en el desarrollo de nuevas ideas."
+          "text": "… disfrutaría especialmente retirándose de todas sus actividades normales para concentrarse en el desarrollo de nuevas ideas."
         },
         {
           "id": "U",
@@ -898,7 +898,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "V",
-          "text": "… encontraría más fácil ser perseverante a pesar de la dificultades que la mayoría de los cristianos"
+          "text": "… encontraría más fácil ser perseverante a pesar de las dificultades que la mayoría de los cristianos"
         },
         {
           "id": "W",
@@ -914,7 +914,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "Z",
-          "text": "… disfrutaría especialmente ocupandose de un grupo cristiano"
+          "text": "… disfrutaría especialmente ocupándose de un grupo cristiano"
         },
         {
           "id": "AA",
@@ -936,23 +936,23 @@ window.DONES_TEST_DATA = {
     },
     {
       "id": "reviewer-2",
-      "title": "Persona cercana 2",
+      "title": "Me puedo imaginar que…",
       "questions": [
         {
           "id": "a",
-          "text": "… disfrutaría ocupandose de los detalles organizativos de ciertas tareas"
+          "text": "… disfrutaría ocupándose de los detalles organizativos de ciertas tareas"
         },
         {
           "id": "b",
-          "text": "… le haría muy nfeliz pasar la mayor parte de su vida en otra cultura."
+          "text": "… le haría muy feliz pasar la mayor parte de su vida en otra cultura."
         },
         {
           "id": "c",
-          "text": "… tendría mejnos dificultades que otras personas permaneciendo soltero."
+          "text": "… tendría menos dificultades que otras personas permaneciendo soltero."
         },
         {
           "id": "d",
-          "text": "… sería capaz de reconocer los motivos que se esconden tras ciertos comportamientos son más facilidad que otros."
+          "text": "… sería capaz de reconocer los motivos que se esconden tras ciertos comportamientos con más facilidad que otros."
         },
         {
           "id": "e",
@@ -964,7 +964,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "g",
-          "text": "… estaría dispuesto a correr riesgos personales para alcanzar su objetivos."
+          "text": "… estaría dispuesto a correr riesgos personales para alcanzar sus objetivos."
         },
         {
           "id": "h",
@@ -992,7 +992,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "n",
-          "text": "… sería más feliz teniendo pocos bienes materiales que tiendo muchos."
+          "text": "… sería más feliz teniendo pocos bienes materiales que teniendo muchos."
         },
         {
           "id": "o",
@@ -1004,7 +1004,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "q",
-          "text": "… sería más fácil teniendo invitados que no teniendolos."
+          "text": "… sería más feliz teniendo invitados que no teniéndolos."
         },
         {
           "id": "r",
@@ -1012,11 +1012,11 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "s",
-          "text": "… sería capaz de interpretar a lo que otros dicen cuando hablan lenguas"
+          "text": "… sería capaz de interpretar lo que otros dicen cuando hablan lenguas"
         },
         {
           "id": "t",
-          "text": "… disfrutaría especialmente retirandose de todas sus actividades normales para concentrarse en el desarrollo de nuevas ideas."
+          "text": "… disfrutaría especialmente retirándose de todas sus actividades normales para concentrarse en el desarrollo de nuevas ideas."
         },
         {
           "id": "u",
@@ -1024,7 +1024,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "v",
-          "text": "… encontraría más fácil ser perseverante a pesar de la dificultades que la mayoría de los cristianos"
+          "text": "… encontraría más fácil ser perseverante a pesar de las dificultades que la mayoría de los cristianos"
         },
         {
           "id": "w",
@@ -1040,7 +1040,7 @@ window.DONES_TEST_DATA = {
         },
         {
           "id": "z",
-          "text": "… disfrutaría especialmente ocupandose de un grupo cristiano"
+          "text": "… disfrutaría especialmente ocupándose de un grupo cristiano"
         },
         {
           "id": "aa",
